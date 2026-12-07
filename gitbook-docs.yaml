@@ -1,0 +1,19 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: OWL AI Docs
+  structure:
+    - type: space
+      key: docs-zh
+      title: 中文
+      path: zh
+      default: true
+      content:
+        directory: ./zh
+        language: zh
+    - type: space
+      key: docs-en
+      title: English
+      path: en
+      content:
+        directory: ./en
+        language: en
