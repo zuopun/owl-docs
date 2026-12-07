@@ -62,7 +62,7 @@ Planned interfaces would bring financial products to wallets, apps, decentralize
 
 ![OWL 2.2 home page with featured portfolios and creator navigation](.gitbook/assets/owl-create-home.png)
 
-*OWL 2.2 home · Portfolio discovery and creator navigation · Chinese-language local demo*
+*OWL 2.2 home · Portfolio discovery and creator navigation · Chinese-language interface*
 
 {% hint style="info" %}
 **Owl in one sentence**

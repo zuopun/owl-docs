@@ -1,6 +1,6 @@
 # System Design
 
-Owl’s reference architecture covers strategy creation, product issuance, capital allocation, trade preparation, on-chain settlement, and audit and governance. AI supports research and trade preparation. This section describes the protocol design. The product screens illustrate the local demo.
+Owl’s reference architecture covers strategy creation, product issuance, capital allocation, trade preparation, on-chain settlement, and audit and governance. AI supports research and trade preparation. This section describes the protocol design.
 
 ## Platform architecture {#platform-view}
 

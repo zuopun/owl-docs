@@ -17,7 +17,7 @@ eToro first launched online trading tools, then introduced social investing and 
 | Founded in 2007 with the aim of reducing dependency on traditional financial institutions. | Retail investing continues to move toward lower-friction, transparent and mobile-first experiences. |
 | Launched OpenBook in 2010, bringing social investing to the platform and supporting copy trading through CopyTrader. | Public performance and commentary became important entry points for product discovery and investment decisions. |
 | Launched CopyFunds in 2017, later renamed Smart Portfolios. | Thematic, packaged and rules-based allocation has scalable demand. |
-| Connected to more than 20 global stock exchanges by 2024. | Demand continues to grow for a unified entry point across markets and asset classes. |
+| Connected to more than 20 global stock exchanges as of 2024. | Demand continues to grow for a unified entry point across markets and asset classes. |
 | Listed on Nasdaq in 2025. In July of that year, eToro reported 40 million registered users from 75 countries. | Social investing and multi-asset platforms have become a mature public-market reference. |
 
 ## Industry growth data {#market-growth}

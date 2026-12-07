@@ -54,7 +54,7 @@ Founding creators in Season 01 receive Founding Creator status. Continued partic
 
 ## Protocol and portfolio fees {#fees}
 
-Investors pay the applicable portfolio fees. The contract allocates the proceeds between the platform and the portfolio manager. The table reflects the business configuration in the Vault Information Form provided on 2026-11-09. The OWL 2.2 local creation form uses demo settings. Actual fees follow the applicable vault contract and product disclosures.
+Investors pay the applicable portfolio fees. The contract allocates the proceeds between the platform and the portfolio manager. The table reflects the current business configuration; official announcements prevail. Actual fees follow the applicable vault contract and product disclosures.
 
 ### Commercial and operational configuration {#rate-limits}
 

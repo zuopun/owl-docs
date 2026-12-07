@@ -9,8 +9,8 @@
 
 * [Product Features](products/product.md)
 * [Market Data](products/market.md)
-* [Economics & Creator Program](products/economy.md)
-* [Risk & Disclosures](products/risk.md)
+* [Economics and Creator Program](products/economy.md)
+* [Risk and Disclosures](products/risk.md)
 
 ## Platform
 

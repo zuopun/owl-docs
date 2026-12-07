@@ -10,6 +10,6 @@ Owl aims to reduce information asymmetry and execution barriers, make AI a unive
 
 Within the Owl network, participants can research markets and manage assets without relying on centralized intermediaries, using transparent, auditable agents and on-chain protocols to determine capital allocation.
 
-{% hint style="info" %}
+{% hint style="success" %}
 Owl’s long-term goal is an open, composable AI-native financial network built by its ecosystem.
 {% endhint %}

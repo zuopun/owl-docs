@@ -5,7 +5,7 @@ Investors can discover portfolios, follow creators and manage holdings in Owl. C
 {% hint style="warning" %}
 **Interface illustrations**
 
-These screenshots show the Chinese-language OWL 2.2 local demo. Portfolio returns, assets under management (AUM), holdings, orders and account records are illustrative. They do not represent actual performance or a promise of returns. Public market quotes in the trading workspace illustrate the workflow.
+These screenshots show the Chinese-language OWL 2.2 interface. Portfolio returns, assets under management (AUM), holdings, orders and account records are illustrative. They do not represent actual performance or a promise of returns. Public market quotes in the trading workspace illustrate the workflow.
 {% endhint %}
 
 {% hint style="info" %}
@@ -22,15 +22,15 @@ The portfolio detail page switches between NAV per share and total assets. It al
 
 ![OWL 2.2 home page showing themed navigation and featured portfolios](../.gitbook/assets/owl-create-home.png)
 
-*Home · Featured portfolios · Local demo*
+*Home · Featured portfolios*
 
 ![Explore page with network filtering, sorting and a portfolio comparison table](../.gitbook/assets/owl-create-explore.png)
 
-*Explore · Network filtering, sorting and portfolio metrics · Local demo*
+*Explore · Network filtering, sorting and portfolio metrics*
 
 ![Portfolio detail with a NAV-per-share chart and deposit form](../.gitbook/assets/owl-create-strategy.png)
 
-*Portfolio detail · NAV per share, detail tabs and deposit form · Local demo*
+*Portfolio detail · NAV per share, detail tabs and deposit form*
 
 ## Follow creators {#follow-creators}
 
@@ -40,7 +40,7 @@ Investors can use the Following view to find a creator’s portfolios and activi
 
 ![Creator directory showing follow controls, selected portfolios and AUM](../.gitbook/assets/owl-create-creators.png)
 
-*Creator directory · Browsing, following and selected portfolios · Local demo*
+*Creator directory · Browsing, following and selected portfolios*
 
 ## Create and manage {#create-manage}
 
@@ -51,15 +51,15 @@ Creating a portfolio takes four steps. Trading scope is optional, with choices f
 3. **Set portfolio parameters.** Configure access conditions, fees, the lock-up period and the minimum deposit.
 4. **Review and publish.** Check the portfolio information and parameters, then connect a wallet when prompted and submit it for publication.
 
-The creator console includes Trading Workspace, Trading Records, Rules, Fee Shares, Holders and Strategy Details. The workspace shows quotes, candlestick charts, order books and recent market trades for spot and perpetual markets. It provides order previews and views of portfolio positions, orders and fills. Public market data comes from Binance USDC spot markets and Hyperliquid perpetual markets. The demo simulates orders, fills and positions in a local ledger.
+The creator console includes Trading Workspace, Trading Records, Rules, Fee Shares, Holders and Strategy Details. The workspace shows quotes, candlestick charts, order books and recent market trades for spot and perpetual markets. It provides order previews and views of portfolio positions, orders and fills. Public market data comes from Binance USDC spot markets and Hyperliquid perpetual markets.
 
 ![Four-step creation flow showing trading scope, operating networks and a portfolio summary](../.gitbook/assets/owl-create-create.png)
 
-*Create a portfolio · Four steps, market selection and portfolio summary · Local demo*
+*Create a portfolio · Four steps, market selection and portfolio summary*
 
 ![Creator trading workspace showing the market area, order form and management tabs](../.gitbook/assets/owl-create-manage.png)
 
-*Creator console · Market data, order entry and portfolio management · Local demo*
+*Creator console · Market data, order entry and portfolio management*
 
 ## Assets and account {#asset-center}
 
@@ -71,7 +71,7 @@ The Assets page shows total assets, invested principal, total profit or loss, an
 
 ![Assets overview showing the account chart, metrics, holdings and transaction history](../.gitbook/assets/owl-create-assets.png)
 
-*Assets overview · Asset history, holdings and transaction records · Local demo*
+*Assets overview · Asset history, holdings and transaction records*
 
 ## Owl intelligence {#owl-intelligence}
 
@@ -82,7 +82,7 @@ The Activity page filters portfolio trades, rebalances and risk-control events b
 
 ![Activity page with agent filtering, portfolio events and AI explanation controls](../.gitbook/assets/owl-create-dynamics.png)
 
-*Activity · Filters, event records and AI explanation controls · Local demo*
+*Activity · Filters, event records and AI explanation controls*
 
 ## Open access {#open-access}
 
