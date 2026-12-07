@@ -4,7 +4,7 @@ Product information, ecosystem partnerships and official support.
 
 ## Official channels {#official-channels}
 
-- [**Official X / Twitter**](https://x.com/OfficialOwl_AI) Product updates, ecosystem news and announcements
+- [**Official X / Twitter**](https://x.com/myowlai) Product updates, ecosystem news and announcements
 - [**Official Telegram**](https://t.me/officialowlai) Community communication and official support
 - [**Owl application**](https://dapp.owlowl.ai) Portfolio discovery, asset management and creator programs
 

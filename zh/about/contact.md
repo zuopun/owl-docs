@@ -4,7 +4,7 @@
 
 ## 官方渠道 {#official-channels}
 
-- [**官方 X / Twitter**](https://x.com/OfficialOwl_AI) 产品更新、生态动态及活动公告
+- [**官方 X / Twitter**](https://x.com/myowlai) 产品更新、生态动态及活动公告
 - [**官方 Telegram**](https://t.me/officialowlai) 社区沟通及官方支持
 - [**Owl 应用**](https://dapp.owlowl.ai) 投资组合发现、资产管理及创作者计划
 
